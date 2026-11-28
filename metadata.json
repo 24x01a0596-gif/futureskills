@@ -1,0 +1,6 @@
+{
+  "name": "Classroom Insight Agent",
+  "description": "Privacy-conscious, local-first classroom session analytics, instructor-reviewed attendance register, and PDF/CSV reporting workspace.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

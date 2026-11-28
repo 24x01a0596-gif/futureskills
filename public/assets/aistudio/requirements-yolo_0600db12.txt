@@ -1,0 +1,2 @@
+# Optional: install only if you have a compatible local YOLO model workflow.
+ultralytics>=8.2
